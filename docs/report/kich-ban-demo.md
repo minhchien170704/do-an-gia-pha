@@ -427,7 +427,7 @@ mvn clean test
 | "Chu trình có bị chặn ở tầng CSDL không?" | **Không** — BR3 là quy tắc duy nhất chỉ bảo vệ ở tầng Service, vì MySQL/MariaDB không cho phép `CHECK` tham chiếu sang bảng khác. Đây là hạn chế đã nêu trong báo cáo. |
 | "Có thể xóa hàng loạt không?" | Chưa triển khai. Xóa đơn lẻ đã bị chặn bởi BR4 nếu người đó đang làm cha/mẹ. |
 | "In ấn cần cài thêm gì?" | Không. Dùng `javafx.print.PrinterJob` của JavaFX — không thêm dependency nào. Nếu máy không có máy in, ứng dụng báo rõ và gợi ý dùng Xuất PNG. |
-| "Tại sao tự viết PngWriter?" | Để tránh `requires java.desktop` (cho `javax.imageio`) và `requires javafx.swing` trong `module-info.java` — giữ module `com.giapha` gọn với đúng 4 dependency. |
+| "Tại sao tự viết PngWriter?" | Để tránh `requires java.desktop` (cho `javax.imageio`) và `requires javafx.swing` trong `module-info.java` — giữ module `com.giapha` gọn với đúng 3 dependency (`javafx.controls`, `javafx.graphics`, `java.sql`). |
 
 ---
 

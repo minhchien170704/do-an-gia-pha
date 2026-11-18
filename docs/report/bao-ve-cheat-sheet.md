@@ -602,7 +602,8 @@ Ba ý tưởng quan trọng:
      `requires javafx.swing;` và còn phải khởi tạo Swing toolkit.
    - Với `java.util.zip` (`Deflater`, `CRC32`) — thuộc `java.base`, **đã có sẵn**
      trong mọi JRE, không cần khai báo gì thêm.
-   → Kết quả: module `com.giapha` giữ được đúng 4 dependency tối thiểu. Đây là
+   → Kết quả: module `com.giapha` giữ được đúng 3 dependency tối thiểu
+   (`javafx.controls`, `javafx.graphics`, `java.sql`). Đây là
    **tính module hóa** đúng nghĩa — mỗi dependency đều có lý do.
 
 2. **Đúng tinh thần đồ án OOP.** `javax.imageio` là API procedural dạng
